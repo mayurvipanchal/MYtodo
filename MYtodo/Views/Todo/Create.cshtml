@@ -1,0 +1,24 @@
+﻿
+@model MYtodo.Models.TodoItem
+<h2>Create Todo</h2>
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label">Title</label>
+        <input asp-for="Title" class="form-control"/>
+        <span asp-validation-for="Title" class="table-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for=" Description " class="form-label">Description</label>
+        <textarea asp-for=" Description " class="form-control" rows="4"></textarea>
+        <span asp-validation-for=" Description " class="table-danger"></span>
+    </div>
+
+    <div class="mb-3 form-check">
+        <label asp-for=" IsCompleted  " class="form-check-label">IsCompleted</label>
+        <input asp-for=" IsCompleted  " class="form-check-input"/>
+    </div>
+    <button type="submit" class="btn btn-primary">Create</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+
+</form>
